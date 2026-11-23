@@ -1,0 +1,3436 @@
+{
+    "STL01": [
+        {
+            "id": "01a001",
+            "content": "اَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "01a002",
+            "content": "اِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "01a003",
+            "content": "اُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "01a004",
+            "content": "رَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "01a005",
+            "content": "رِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "01a006",
+            "content": "رُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "01a007",
+            "content": "اَرْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "01a008",
+            "content": "اِرْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "01a009",
+            "content": "اُرْ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL02": [
+        {
+            "id": "02a001",
+            "content": "زَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "02a002",
+            "content": "زِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "02a003",
+            "content": "زُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "02a004",
+            "content": "اَزْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "02a005",
+            "content": "اِزْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "02a006",
+            "content": "اُزْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "02a007",
+            "content": "اَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "02a008",
+            "content": "اِ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "02a009",
+            "content": "اُ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL03": [
+        {
+            "id": "03a001",
+            "content": "رَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "03a002",
+            "content": "رِ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "03a003",
+            "content": "رُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "03a004",
+            "content": "اَرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "03a005",
+            "content": "اِرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "03a006",
+            "content": "اُرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "03a007",
+            "content": "زَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "03a008",
+            "content": "زِ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "03a009",
+            "content": "زُ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL04": [
+        {
+            "id": "04a001",
+            "content": "اَزْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "04a002",
+            "content": "اِزْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "04a003",
+            "content": "اُزْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "04a004",
+            "content": "زَرْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "04a005",
+            "content": "زِرْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "04a006",
+            "content": "زُرْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "04a007",
+            "content": "زَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "04a008",
+            "content": "زِرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "04a009",
+            "content": "زُرْ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL05": [
+        {
+            "id": "05a001",
+            "content": "اَزْرُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "05a002",
+            "content": "اِزْرُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "05a003",
+            "content": "اُزْرُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "05a004",
+            "content": "اَزْرُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "05a005",
+            "content": "اِزْرُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "05a006",
+            "content": "اُزْرُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "05a007",
+            "content": "اُرْزُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "05a008",
+            "content": "اُرْزُ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL06": [
+        {
+            "id": "06a001",
+            "content": "مَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "06a002",
+            "content": "مِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "06a003",
+            "content": "مُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "06a004",
+            "content": "اَمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "06a005",
+            "content": "اِمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "06a006",
+            "content": "اُمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "06a007",
+            "content": "اُمْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "06a008",
+            "content": "اِمْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "06a009",
+            "content": "اَمْ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL07": [
+        {
+            "id": "07a001",
+            "content": "مُرْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "07a002",
+            "content": "مُزْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "07a003",
+            "content": "رُمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "07a004",
+            "content": "مُرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "07a005",
+            "content": "اَمَرَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "07a006",
+            "content": "اُمِرَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "07a007",
+            "content": "اَمَرَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "07a008",
+            "content": "اَمْرُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "07a009",
+            "content": "اُمِرَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "07a010",
+            "content": "اَمْرُ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL08": [
+        {
+            "id": "08a001",
+            "content": "اِمْرُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "08a002",
+            "content": "رَمْزُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "08a003",
+            "content": "اِرْمِ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "08a004",
+            "content": "مَرْمَرْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "08a005",
+            "content": "رَمْرَمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "08a006",
+            "content": "زَمْزَمْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "08a007",
+            "content": "اَرْزَمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "08a008",
+            "content": "زَمْزَمْ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL09": [
+        {
+            "id": "09a001",
+            "content": "تَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "09a002",
+            "content": "تِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "09a003",
+            "content": "تُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "09a004",
+            "content": "مَتْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "09a005",
+            "content": "مِتْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "09a006",
+            "content": "مُتْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "09a007",
+            "content": "تَرِرْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "09a008",
+            "content": "تَمَرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "09a009",
+            "content": "زُرْتَ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL10": [
+        {
+            "id": "10a001",
+            "content": "اَمَرْتِ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "10a002",
+            "content": "مَرَرْتُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "10a003",
+            "content": "اُمِرْتُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "10a004",
+            "content": "اَمَرَتْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "10a005",
+            "content": "اَمَرْتُمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "10a006",
+            "content": "اُمِرْتُمْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "10a007",
+            "content": "مَرَرْتُمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "10a008",
+            "content": "مُرِرْتُمْ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL11": [
+        {
+            "id": "11a001",
+            "content": "نَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "11a002",
+            "content": "نِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "11a003",
+            "content": "نُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "11a004",
+            "content": "اَنْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "11a005",
+            "content": "اِنْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "11a006",
+            "content": "زِنْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "11a007",
+            "content": "مَنْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "11a008",
+            "content": "مِنْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "11a009",
+            "content": "نَمْ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL12": [
+        {
+            "id": "12a001",
+            "content": "اَنْتَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "12a002",
+            "content": "نِمْتَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "12a003",
+            "content": "اَنْتُمْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "12a004",
+            "content": "نِمْتُمْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "12a005",
+            "content": "نَزِرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "12a006",
+            "content": "نَزِنُ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL13": [
+        {
+            "id": "13a001",
+            "content": "اَمَرْنَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "13a002",
+            "content": "اُمِرْنَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "13a003",
+            "content": "مَرَرْنَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "13a004",
+            "content": "اَمْرَرْنَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "13a005",
+            "content": "مُرِرْنَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "13a006",
+            "content": "اَمْرَرْنَ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL14": [
+        {
+            "id": "14a001",
+            "content": "يَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "14a002",
+            "content": "يِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "14a003",
+            "content": "يُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "14a004",
+            "content": "اَيْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "14a005",
+            "content": "اَيْمُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "14a006",
+            "content": "زَيْتُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "14a007",
+            "content": "مَيْتُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "14a008",
+            "content": "رَاْيُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "14a009",
+            "content": "رَمْيُ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL15": [
+        {
+            "id": "15a001",
+            "content": "يَمَنْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "15a002",
+            "content": "مَرْيَمْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "15a003",
+            "content": "مَيْزَرْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "15a004",
+            "content": "مَيْمَنْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "15a005",
+            "content": "اَيْمَنْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "15a006",
+            "content": "زَيْتَيْنِ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "15a007",
+            "content": "اَيْمَيْنِ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "15a008",
+            "content": "مَيْتَيْمِ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "15a009",
+            "content": "مَرْيَمْ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL16": [
+        {
+            "id": "16a001",
+            "content": "بَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "16a002",
+            "content": "بِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "16a003",
+            "content": "بُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "16a004",
+            "content": "اَبْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "16a005",
+            "content": "اِبْنُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "16a006",
+            "content": "بِنْتُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "16a007",
+            "content": "بَيْتُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "16a008",
+            "content": "بَيْنُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "16a009",
+            "content": "رَيْبُ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL17": [
+        {
+            "id": "17a001",
+            "content": "زَيْنَبْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "17a002",
+            "content": "بَرْبَرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "17a003",
+            "content": "بَيْرَمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "17a004",
+            "content": "اَبْرَمْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "17a005",
+            "content": "مِنْبَرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "17a006",
+            "content": "بِاَمْرَيْنِ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "17a007",
+            "content": "بِبَيْتَيْنِ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "17a008",
+            "content": "مِنْبَرَيْنِ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "17a009",
+            "content": "زَيْنَبَيْنِ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL18": [
+        {
+            "id": "18a001",
+            "content": "كَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "18a002",
+            "content": "كِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "18a003",
+            "content": "كُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "18a004",
+            "content": "كَمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "18a005",
+            "content": "كُمْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "18a006",
+            "content": "كُنْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "18a007",
+            "content": "كَيْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "18a008",
+            "content": "بَكْرُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "18a009",
+            "content": "مَكْرُ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL19": [
+        {
+            "id": "19a001",
+            "content": "كَرْمُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "19a002",
+            "content": "كَنْزُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "19a003",
+            "content": "تَرْكُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "19a004",
+            "content": "كَتَبَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "19a005",
+            "content": "يَكْتُبُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "19a006",
+            "content": "تَرَكَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "19a007",
+            "content": "يَتْرُكُ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL20": [
+        {
+            "id": "20a001",
+            "content": "كَتَبْتُمْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "20a002",
+            "content": "اَمَرَكَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "20a003",
+            "content": "اَمَرَتْكَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "20a004",
+            "content": "كُنْتُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "20a005",
+            "content": "مُمْكِنْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "20a006",
+            "content": "كُنْتُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "20a007",
+            "content": "مُمْكِنْ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL21": [
+        {
+            "id": "21a001",
+            "content": "لَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "21a002",
+            "content": "لِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "21a003",
+            "content": "لُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "21a004",
+            "content": "اَلْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "21a005",
+            "content": "بَلْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "21a006",
+            "content": "لَمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "21a007",
+            "content": "لُمْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "21a008",
+            "content": "لَنْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "21a009",
+            "content": "كُلْ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL22": [
+        {
+            "id": "22a001",
+            "content": "نَزَلَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "22a002",
+            "content": "لَزِمَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "22a003",
+            "content": "كَمُلَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "22a004",
+            "content": "اَنْزَلَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "22a005",
+            "content": "اَلْزَمَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "22a006",
+            "content": "اَكْمَلَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "22a007",
+            "content": "اَكَلَتْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "22a008",
+            "content": "اَكَلْنَ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL23": [
+        {
+            "id": "23a001",
+            "content": "اَكَلْتَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "23a002",
+            "content": "اَكَلْتِ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "23a003",
+            "content": "اَكَلْتُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "23a004",
+            "content": "اَكَلْتُمْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "23a005",
+            "content": "بُلْبُلْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "23a006",
+            "content": "يَلَمْلَمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "23a007",
+            "content": "تَزَلْزَلَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "23a008",
+            "content": "يَتَزَلْزَلُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "23a009",
+            "content": "مُتَزَلْزِلْ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL24": [
+        {
+            "id": "24a001",
+            "content": "وَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "24a002",
+            "content": "وِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "24a003",
+            "content": "وُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "24a004",
+            "content": "اَوْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "24a005",
+            "content": "رَوْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "24a006",
+            "content": "نَوْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "24a007",
+            "content": "لَوْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "24a008",
+            "content": "وَرَمْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "24a009",
+            "content": "وَتَرْ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL25": [
+        {
+            "id": "25a001",
+            "content": "وَمَنْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "25a002",
+            "content": "وَلَنْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "25a003",
+            "content": "وَلَمْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "25a004",
+            "content": "وَكَمْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "25a005",
+            "content": "اَوْلُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "25a006",
+            "content": "رَوْمُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "25a007",
+            "content": "يَوْمُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "25a008",
+            "content": "كَوْنُ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL26": [
+        {
+            "id": "26a001",
+            "content": "وَيْلُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "26a002",
+            "content": "وَزْنُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "26a003",
+            "content": "كَوْكَبْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "26a004",
+            "content": "مَوْكِبْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "26a005",
+            "content": "اَوْلَمْتُمْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "26a006",
+            "content": "اَوْتَرْتُمْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "26a007",
+            "content": "كَوْكَبْ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL27": [
+        {
+            "id": "27a001",
+            "content": "هَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "27a002",
+            "content": "هِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "27a003",
+            "content": "هُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "27a004",
+            "content": "هَبْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "27a005",
+            "content": "هَمْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "27a006",
+            "content": "هَلْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "27a007",
+            "content": "هُوَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "27a008",
+            "content": "هِيَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "27a009",
+            "content": "هُمْ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL28": [
+        {
+            "id": "28a001",
+            "content": "زُهْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "28a002",
+            "content": "اَهَمْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "28a003",
+            "content": "وَهَبْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "28a004",
+            "content": "لَهَبْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "28a005",
+            "content": "وَهَمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "28a006",
+            "content": "لَهُمْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "28a007",
+            "content": "بِهِمْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "28a008",
+            "content": "مِنْهُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "28a009",
+            "content": "مِنْهُمْ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL29": [
+        {
+            "id": "29a001",
+            "content": "اِلَيْهِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "29a002",
+            "content": "اِلَيْهِمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "29a003",
+            "content": "اَمْهِلْهُمْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "29a004",
+            "content": "فَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "29a005",
+            "content": "فِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "29a006",
+            "content": "فُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "29a007",
+            "content": "فَمْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "29a008",
+            "content": "فَنْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "29a009",
+            "content": "كَفْ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL30": [
+        {
+            "id": "30a001",
+            "content": "فَلَكْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "30a002",
+            "content": "كَفَنْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "30a003",
+            "content": "نَفَرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "30a004",
+            "content": "فَوْرُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "30a005",
+            "content": "فَوْزُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "30a006",
+            "content": "فَهْمُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "30a007",
+            "content": "فِكْرُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "30a008",
+            "content": "زِفْرُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "30a009",
+            "content": "كِفْلُ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL31": [
+        {
+            "id": "31a001",
+            "content": "فُلْفُلْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "31a002",
+            "content": "نَوْفَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "31a003",
+            "content": "نَوْفَلْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "31a004",
+            "content": "فَهِمَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "31a005",
+            "content": "يَفْهَمُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "31a006",
+            "content": "اِفْهَمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "31a007",
+            "content": "اِفْتَتَنَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "31a008",
+            "content": "يَفْتَتِنُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "31a009",
+            "content": "اِفْتَكَرَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "31a010",
+            "content": "يَفْتَكِرُ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL32": [
+        {
+            "id": "32a001",
+            "content": "قَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "32a002",
+            "content": "قِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "32a003",
+            "content": "قُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "32a004",
+            "content": "زُقْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "32a005",
+            "content": "قِنْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "32a006",
+            "content": "قُلْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "32a007",
+            "content": "قُمْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "32a008",
+            "content": "قِفْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "32a009",
+            "content": "قِهْ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL33": [
+        {
+            "id": "33a001",
+            "content": "قَلْبُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "33a002",
+            "content": "قَبْلُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "33a003",
+            "content": "فَوْقُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "33a004",
+            "content": "قَلَمْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "33a005",
+            "content": "قَمَرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "33a006",
+            "content": "لَقَبْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "33a007",
+            "content": "قُمْقُمْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "33a008",
+            "content": "اِقْتَرَبَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "33a009",
+            "content": "يَقْتَرِبُ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL34": [
+        {
+            "id": "34a001",
+            "content": "اَنْقَلَبَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "34a002",
+            "content": "يَنْقَلِبُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "34a003",
+            "content": "كَفَرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "34a004",
+            "content": "قَفَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "34a005",
+            "content": "فَلَكْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "34a006",
+            "content": "فَلَقْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "34a007",
+            "content": "فَرْكُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "34a008",
+            "content": "فَرْقُ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL35": [
+        {
+            "id": "35a001",
+            "content": "شَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "35a002",
+            "content": "شِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "35a003",
+            "content": "شُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "35a004",
+            "content": "رَشْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "35a005",
+            "content": "بُشْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "35a006",
+            "content": "شَرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "35a007",
+            "content": "شَقْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "35a008",
+            "content": "شَمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "35a009",
+            "content": "شَكْ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL36": [
+        {
+            "id": "36a001",
+            "content": "بِشْرُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "36a002",
+            "content": "شِرْبَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "36a003",
+            "content": "شَهْرُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "36a004",
+            "content": "نَشْرُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "36a005",
+            "content": "شُكْرُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "36a006",
+            "content": "شُرْبُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "36a007",
+            "content": "مَشْرَبْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "36a008",
+            "content": "مَشْرِبْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "36a009",
+            "content": "مَشْرِقْ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL37": [
+        {
+            "id": "37a001",
+            "content": "مُشْتَهِرْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "37a002",
+            "content": "مُشْتَرَكْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "37a003",
+            "content": "اَشْتَهَرَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "37a004",
+            "content": "يَشْتَهِرُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "37a005",
+            "content": "اِبْرَنْشَقَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "37a006",
+            "content": "يَبْرَنْشِقُ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL38": [
+        {
+            "id": "38a001",
+            "content": "سَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "38a002",
+            "content": "سِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "38a003",
+            "content": "سُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "38a004",
+            "content": "بَسْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "38a005",
+            "content": "سَمْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "38a006",
+            "content": "سِرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "38a007",
+            "content": "سِنْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "38a008",
+            "content": "سِلْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "38a009",
+            "content": "سَفَرْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "38a0010",
+            "content": "سَقَرْ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL39": [
+        {
+            "id": "39a001",
+            "content": "سَبَقْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "39a002",
+            "content": "سَلَفْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "39a003",
+            "content": "سَمَكْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "39a004",
+            "content": "فَرَسْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "39a005",
+            "content": "مَسْلَكْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "39a006",
+            "content": "مَسْكَنْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "39a007",
+            "content": "مُسْلِمْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "39a008",
+            "content": "مُسْرِفْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "39a009",
+            "content": "سِمْسِمْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "39a010",
+            "content": "اَسْلَمَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "39a011",
+            "content": "يُسْلِمُ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL40": [
+        {
+            "id": "40a001",
+            "content": "ثَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "40a002",
+            "content": "ثِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "40a003",
+            "content": "ثُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "40a004",
+            "content": "بَثْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "40a005",
+            "content": "ثِبْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "40a006",
+            "content": "اِسْتَيْسَرَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "40a007",
+            "content": "يَسْتَيْسِرُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "40a008",
+            "content": "ثَمْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "40a009",
+            "content": "ثِنْ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL41": [
+        {
+            "id": "41a001",
+            "content": "ثَمَرْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "41a002",
+            "content": "ثَمَنْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "41a003",
+            "content": "ثَوْرُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "41a004",
+            "content": "ثَوْبُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "41a005",
+            "content": "ثَيْبُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "41a006",
+            "content": "مِثْلُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "41a007",
+            "content": "مُثْلُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "41a008",
+            "content": "مَثَلْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "41a009",
+            "content": "كَوْثَرْ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL42": [
+        {
+            "id": "42a001",
+            "content": "اَكْثَرَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "42a002",
+            "content": "يُكْثِرُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "42a003",
+            "content": "اَثْبَتَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "42a004",
+            "content": "يُثْبِتُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "42a005",
+            "content": "اِسْتَكْثَرَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "42a006",
+            "content": "يَسْتَكْثِرُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "42a007",
+            "content": "اِسْتَثْقَلَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "42a008",
+            "content": "يَسْتَثْقِلُ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL43": [
+        {
+            "id": "43a001",
+            "content": "سَمَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "43a002",
+            "content": "ثَمَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "43a003",
+            "content": "سَبْتُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "43a004",
+            "content": "ثَبْتُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "43a005",
+            "content": "سَلْسُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "43a006",
+            "content": "ثَلْثُ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL44": [
+        {
+            "id": "44a001",
+            "content": "صَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "44a002",
+            "content": "صِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "44a003",
+            "content": "صُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "44a004",
+            "content": "صُمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "44a005",
+            "content": "صِفْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "44a006",
+            "content": "فَصْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "44a007",
+            "content": "صَرَفْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "44a008",
+            "content": "صَبَرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "44a009",
+            "content": "بَصَرْ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL45": [
+        {
+            "id": "45a001",
+            "content": "قَصَبْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "45a002",
+            "content": "نَصَرَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "45a003",
+            "content": "يَنْصُرُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "45a004",
+            "content": "اَسْتَبْصَرَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "45a005",
+            "content": "يَسْتَبْصِرُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "45a006",
+            "content": "سَفَرْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "45a007",
+            "content": "صَفَرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "45a008",
+            "content": "سَيْفُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "45a009",
+            "content": "صَيْفُ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL46": [
+        {
+            "id": "46a001",
+            "content": "اِنْتَسَبَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "46a002",
+            "content": "اِنْتَصَبَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "46a003",
+            "content": "طَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "46a004",
+            "content": "طِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "46a005",
+            "content": "طُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "46a006",
+            "content": "طَلْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "46a007",
+            "content": "طَيْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "46a008",
+            "content": "شَطْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "46a009",
+            "content": "بَطْ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL47": [
+        {
+            "id": "47a001",
+            "content": "قَطْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "47a002",
+            "content": "فَقَطْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "47a003",
+            "content": "وَطَنْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "47a004",
+            "content": "طَلَبْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "47a005",
+            "content": "طَرَفْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "47a006",
+            "content": "طُهْرُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "47a007",
+            "content": "طِفْلُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "47a008",
+            "content": "مَطَرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "47a009",
+            "content": "مَطْلَبْ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL48": [
+        {
+            "id": "48a001",
+            "content": "مَسْقَطْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "48a002",
+            "content": "مَوْطِنْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "48a003",
+            "content": "مَرْبِطْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "48a004",
+            "content": "اِصْطَبَرَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "48a005",
+            "content": "يَصْطَبِرُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "48a006",
+            "content": "اَسْتَوْطَنَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "48a007",
+            "content": "يَسْتَوْطِنُ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL49": [
+        {
+            "id": "49a001",
+            "content": "تَرَفْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "49a002",
+            "content": "طَرَفْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "49a003",
+            "content": "سَبْتُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "49a004",
+            "content": "سَبْطُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "49a005",
+            "content": "مُسْتَتِرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "49a006",
+            "content": "مُسْتَطِرْ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL50": [
+        {
+            "id": "50a001",
+            "content": "جَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "50a002",
+            "content": "جِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "50a003",
+            "content": "جُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "50a004",
+            "content": "جَمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "50a005",
+            "content": "جَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "50a006",
+            "content": "جِنْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "50a007",
+            "content": "جَبْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "50a008",
+            "content": "جُلْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "50a009",
+            "content": "جَبَلْ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL51": [
+        {
+            "id": "51a001",
+            "content": "جَمَلْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "51a002",
+            "content": "اَجْرُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "51a003",
+            "content": "فَجْرُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "51a004",
+            "content": "جَوْهَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "51a005",
+            "content": "جَوْرَبْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "51a006",
+            "content": "تَجَوْرَبَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "51a007",
+            "content": "يَتَجَوْرَبُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "51a008",
+            "content": "اِسْتَجْلَبَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "51a009",
+            "content": "يَسْتَجْلِبُ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL52": [
+        {
+            "id": "52a001",
+            "content": "خَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "52a002",
+            "content": "خِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "52a003",
+            "content": "خُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "52a004",
+            "content": "خَبْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "52a005",
+            "content": "خَلْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "52a006",
+            "content": "خَرَجْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "52a007",
+            "content": "خَبَرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "52a008",
+            "content": "خَشَبْ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL53": [
+        {
+            "id": "53a001",
+            "content": "خَلَفْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "53a002",
+            "content": "خَيْرُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "53a003",
+            "content": "خَتْمُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "53a004",
+            "content": "خَمْرُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "53a005",
+            "content": "خَوْفُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "53a006",
+            "content": "مَخْرَجْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "53a007",
+            "content": "مُخْبِرْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "53a008",
+            "content": "اَخْرَجَ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL54": [
+        {
+            "id": "54a001",
+            "content": "يُخْرِجُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "54a002",
+            "content": "اَخْبَرَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "54a003",
+            "content": "يُخْبِرُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "54a004",
+            "content": "اِسْتَخْبَرَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "54a005",
+            "content": "يَسْتَخْبِرُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "54a006",
+            "content": "اِسْتَخْرَجَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "54a007",
+            "content": "يَسْتَخْرِجُ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL55": [
+        {
+            "id": "55a001",
+            "content": "حَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "55a002",
+            "content": "حِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "55a003",
+            "content": "حُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "55a004",
+            "content": "حَيْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "55a005",
+            "content": "حِلْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "55a006",
+            "content": "حَجْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "55a007",
+            "content": "حَسَنْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "55a008",
+            "content": "حَسَبْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "55a009",
+            "content": "حَسَدْ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL56": [
+        {
+            "id": "56a001",
+            "content": "مُحْسِبْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "56a002",
+            "content": "مَحْشَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "56a003",
+            "content": "مِنْحَرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "56a004",
+            "content": "مَحْفَلْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "56a005",
+            "content": "اَحْسَنَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "56a006",
+            "content": "اِمْتَحَنَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "56a007",
+            "content": "يَمْتَحِنُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "56a008",
+            "content": "اِحْتَمَلَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "56a009",
+            "content": "يَحْتَمِلُ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL57": [
+        {
+            "id": "57a001",
+            "content": "اِسْتَحْسَنَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "57a002",
+            "content": "يَسْتَحْسِنُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "57a003",
+            "content": "اِحْرَنْجَمَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "57a004",
+            "content": "يَحْرَنْجِمُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "57a005",
+            "content": "خَلْقُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "57a006",
+            "content": "حَلْقُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "57a007",
+            "content": "خَتْمُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "57a008",
+            "content": "حَتْمُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "57a009",
+            "content": "اَرْخَمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "58a001",
+            "content": "اَرْحَمْ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL58": [
+        {
+            "id": "58a001",
+            "content": "غَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "58a002",
+            "content": "غِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "58a003",
+            "content": "غُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "58a004",
+            "content": "غَمْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "58a005",
+            "content": "غَبْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "58a006",
+            "content": "غِلْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "58a007",
+            "content": "غَيْرُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "58a008",
+            "content": "بَغْلُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "58a009",
+            "content": "فَرْغُ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL59": [
+        {
+            "id": "59a001",
+            "content": "غَبْغَبْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "59a002",
+            "content": "مَبْلَغْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "59a003",
+            "content": "مَغْرِبْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "59a004",
+            "content": "اِغْلِبْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "59a005",
+            "content": "اِغْفِرْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "59a006",
+            "content": "اِشْتَغَلَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "59a007",
+            "content": "يَشْتَغِلُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "59a008",
+            "content": "اِسْتَغْفَرَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "59a009",
+            "content": "يَسْتَغْفِرُ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL60": [
+        {
+            "id": "60a001",
+            "content": "عَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "60a002",
+            "content": "عِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "60a003",
+            "content": "عُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "60a004",
+            "content": "بِعْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "60a005",
+            "content": "عَنْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "60a006",
+            "content": "عَمْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "60a007",
+            "content": "سَعْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "60a008",
+            "content": "مَعَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "60a009",
+            "content": "عَرَبَ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL61": [
+        {
+            "id": "61a001",
+            "content": "عَجَمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "61a002",
+            "content": "عَجَبْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "61a003",
+            "content": "عَمَلْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "61a004",
+            "content": "عِلمُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "61a005",
+            "content": "عُمْرُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "61a006",
+            "content": "جَمْعُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "61a007",
+            "content": "جَعْلُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "61a008",
+            "content": "عَبْعَبْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "61a009",
+            "content": "عَسْكَرْ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL62": [
+        {
+            "id": "62a001",
+            "content": "عَيْلَمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "62a002",
+            "content": "جَعْفَرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "62a003",
+            "content": "عَنْبَرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "62a004",
+            "content": "غَيْنُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "62a005",
+            "content": "عَيْنُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "62a006",
+            "content": "بَغْلُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "62a007",
+            "content": "بَعْلُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "62a008",
+            "content": "بَلْغُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "62a009",
+            "content": "بَلْعُ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL63": [
+        {
+            "id": "63a001",
+            "content": "دَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "63a002",
+            "content": "دِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "63a003",
+            "content": "دُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "63a004",
+            "content": "دُمْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "63a005",
+            "content": "دُبْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "63a006",
+            "content": "دُفْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "63a007",
+            "content": "رِدْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "63a008",
+            "content": "زِدْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "63a009",
+            "content": "قَدْ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL64": [
+        {
+            "id": "64a001",
+            "content": "دَرْسُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "64a002",
+            "content": "دَفْعُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "64a003",
+            "content": "دَبْغُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "64a004",
+            "content": "دَلْكُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "64a005",
+            "content": "دَهْرُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "64a006",
+            "content": "دُهْنُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "64a007",
+            "content": "دُلْدُلْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "64a008",
+            "content": "فُدْفُدْ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL65": [
+        {
+            "id": "65a001",
+            "content": "هُدْهُدْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "65a002",
+            "content": "اُشْدُدْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "65a003",
+            "content": "اِعْتَدَلَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "65a004",
+            "content": "يَعْتَدِلُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "65a005",
+            "content": "اِسْتَرْشَدَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "65a006",
+            "content": "يَسْتَرْشِدُ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL66": [
+        {
+            "id": "66a001",
+            "content": "ضَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "66a002",
+            "content": "ضِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "66a003",
+            "content": "ضُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "66a004",
+            "content": "ضَيْفُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "66a005",
+            "content": "عَضْلُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "66a006",
+            "content": "ضَهْبُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "66a007",
+            "content": "ضَبْطُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "66a008",
+            "content": "ضَعْفُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "66a009",
+            "content": "عَرْضُ",
+            "type": "dictant_vowel"
+        }
+    ],
+    "STL67": [
+        {
+            "id": "67a001",
+            "content": "مَضْرِبْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "67a002",
+            "content": "مِضْرَبْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "67a003",
+            "content": "اِضْرِبْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "67a004",
+            "content": "تَضْرِبُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "67a005",
+            "content": "اَضْرَبَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "67a006",
+            "content": "نَضْرِبُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "67a007",
+            "content": "اِضْطَرَبَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "67a008",
+            "content": "يَضْطَرِبُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "67a009",
+            "content": "اِسْتَضْعَفَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "67a010",
+            "content": "يَسْتَضْعِفُ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL68": [
+        {
+            "id": "68a001",
+            "content": "دَرْسُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "68a002",
+            "content": "ضَرْسُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "68a003",
+            "content": "وَدْعُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "68a004",
+            "content": "وَضْعُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "68a005",
+            "content": "بَعْدُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "68a006",
+            "content": "بَعْضُ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL69": [
+        {
+            "id": "69a001",
+            "content": "ذَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "69a002",
+            "content": "ذِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "69a003",
+            "content": "ذُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "69a004",
+            "content": "اِذْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "69a005",
+            "content": "مُذْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "69a006",
+            "content": "خُذْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "69a007",
+            "content": "عُذْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "69a008",
+            "content": "ذُبْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "69a009",
+            "content": "ذُقْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "69a010",
+            "content": "ذَرْ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL70": [
+        {
+            "id": "70a001",
+            "content": "مُنْذُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "70a002",
+            "content": "اِذْنُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "70a003",
+            "content": "بَذْلُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "70a004",
+            "content": "ذِكْرُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "70a005",
+            "content": "ذِهْنُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "70a006",
+            "content": "ذَهَبْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "70a007",
+            "content": "مَذْهَبْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "70a008",
+            "content": "ذَهَلَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "70a009",
+            "content": "يَذْهَلُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "70a010",
+            "content": "بَذَلَ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL71": [
+        {
+            "id": "71a001",
+            "content": "يَبْذُلُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "71a002",
+            "content": "اَذْهَبَ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "71a003",
+            "content": "يُذْهِبُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "71a004",
+            "content": "ذِفْرُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "71a005",
+            "content": "زِفْرُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "71a006",
+            "content": "بَذْلُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "71a007",
+            "content": "بَزْلُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "71a008",
+            "content": "اَبْذَلْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "71a009",
+            "content": "اَبْزَلْ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL72": [
+        {
+            "id": "72a001",
+            "content": "ظَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "72a002",
+            "content": "ظِ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "72a003",
+            "content": "ظُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "72a004",
+            "content": "ظَنْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "72a005",
+            "content": "ظِلْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "72a006",
+            "content": "قَظْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "72a007",
+            "content": "حَظْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "72a008",
+            "content": "عَظْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "72a009",
+            "content": "لَظْ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL73": [
+        {
+            "id": "73a001",
+            "content": "ظَفَرْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "73a002",
+            "content": "نَظَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "73a003",
+            "content": "حَظَرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "73a004",
+            "content": "ظَمَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "73a005",
+            "content": "ظَلَفْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "73a006",
+            "content": "عِظَمْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "73a007",
+            "content": "نَظْمُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "73a008",
+            "content": "ظَلْفُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "73a009",
+            "content": "ظِلْفُ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL74": [
+        {
+            "id": "74a001",
+            "content": "حِظْلُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "74a002",
+            "content": "ظُلْمُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "74a003",
+            "content": "ظُهْرُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "74a004",
+            "content": "اَظْهَرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "74a005",
+            "content": "اَظْفَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "74a006",
+            "content": "مَظْهَرْ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "74a007",
+            "content": "مَنْظَرْ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "74a008",
+            "content": "مُظْهِرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "74a009",
+            "content": "مُظّلِمْ",
+            "type": "fill_it_up"
+        }
+    ],
+    "STL75": [
+        {
+            "id": "75a001",
+            "content": "ظَهَرَ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "75a002",
+            "content": "يَظْهِرُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "75a003",
+            "content": "نَظَرَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "75a004",
+            "content": "يَنْظُرُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "75a005",
+            "content": "ظَلَمَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "75a006",
+            "content": "يَظْلِمُ",
+            "type": "fill_it_up"
+        },
+        {
+            "id": "75a007",
+            "content": "اِنْتَظَمَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "75a008",
+            "content": "يَنْتَظِمُ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "75a009",
+            "content": "اِسْتَعْظَمَ",
+            "type": "dictant_vowel"
+        },
+        {
+            "id": "75a010",
+            "content": "يَسْتَعْظِمُ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL76": [
+        {
+            "id": "76a001",
+            "content": "ذَفَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "76a002",
+            "content": "ظَفَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "76a003",
+            "content": "حَظَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "76a004",
+            "content": "حَضَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "76a005",
+            "content": "ظَهْرُ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "76a006",
+            "content": "ضَهْرُ",
+            "type": "dictant_both"
+        }
+    ],
+    "STL77": [
+        {
+            "id": "77a001",
+            "content": "زَهَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "77a002",
+            "content": "ظَهَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "77a003",
+            "content": "اَزْهَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "77a004",
+            "content": "اَظْهَرْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "77a005",
+            "content": "اَعْزَمْ",
+            "type": "dictant_both"
+        },
+        {
+            "id": "77a006",
+            "content": "اَعْظَمْ",
+            "type": "dictant_both"
+        }
+    ]
+}

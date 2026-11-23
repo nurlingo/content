@@ -1,0 +1,176 @@
+[
+    {
+        "name": "Makkah",
+        "name_en": "Makkah",
+        "name_ru": "Мекка",
+        "description": "Learn basic reading starting from easy letters",
+        "icon": "Makkah",
+        "levels": [
+            {
+                "name": "إ ر ز",
+                "lessons": [
+                    "STL01",
+                    "STL02",
+                    "STL03",
+                    "STL04",
+                    "STL05"
+                ]
+            },
+            {
+                "name": "م ت",
+                "lessons": [
+                    "STL06",
+                    "STL07",
+                    "STL08",
+                    "STL09",
+                    "STL10"
+                ]
+            },
+            {
+                "name": "ن ي",
+                "lessons": [
+                    "STL11",
+                    "STL12",
+                    "STL13",
+                    "STL14",
+                    "STL15"
+                ]
+            },
+            {
+                "name": "ب ك",
+                "lessons": [
+                    "STL16",
+                    "STL17",
+                    "STL18",
+                    "STL19",
+                    "STL20"
+                ]
+            },
+            {
+                "name": "ل و",
+                "lessons": [
+                    "STL21",
+                    "STL22",
+                    "STL23",
+                    "STL24",
+                    "STL25",
+                    "STL26"
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Madinah",
+        "name_en": "Madinah",
+        "name_ru": "Медина",
+        "description": "Learn to read the rest of the letters!",
+        "icon": "Madinah",
+        "levels": [
+            {
+                "name": "ه ف",
+                "lessons": [
+                    "STL27",
+                    "STL28",
+                    "STL29",
+                    "STL30",
+                    "STL31"
+                ]
+            },
+            {
+                "name": "ق ش",
+                "lessons": [
+                    "STL32",
+                    "STL33",
+                    "STL34",
+                    "STL35",
+                    "STL36"
+                ]
+            },
+            {
+                "name": "س ث",
+                "lessons": [
+                    "STL37",
+                    "STL38",
+                    "STL39",
+                    "STL40",
+                    "STL41",
+                    "STL42",
+                    "STL43"
+                ]
+            },
+            {
+                "name": "ص ط",
+                "lessons": [
+                    "STL44",
+                    "STL45",
+                    "STL46",
+                    "STL47",
+                    "STL48",
+                    "STL49"
+                ]
+            },
+            {
+                "name": "ج خ",
+                "lessons": [
+                    "STL50",
+                    "STL51",
+                    "STL52",
+                    "STL53",
+                    "STL54"
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Al-Quds",
+        "name_en": "Al-Quds",
+        "name_ru": "Аль-Кудс",
+        "description": "Learn more advanced rules to access the Quran.",
+        "icon": "Al-Quds",
+        "levels": [
+            {
+                "name": "ح غ",
+                "lessons": [
+                    "STL55",
+                    "STL56",
+                    "STL57",
+                    "STL58",
+                    "STL59"
+                ]
+            },
+            {
+                "name": "ع د",
+                "lessons": [
+                    "STL60",
+                    "STL61",
+                    "STL62",
+                    "STL63",
+                    "STL64",
+                    "STL65"
+                ]
+            },
+            {
+                "name": "ض ذ",
+                "lessons": [
+                    "STL66",
+                    "STL67",
+                    "STL68",
+                    "STL69",
+                    "STL70",
+                    "STL71"
+                ]
+            },
+            {
+                "name": "ظ",
+                "lessons": [
+                    "STL72",
+                    "STL73",
+                    "STL74",
+                    "STL75",
+                    "STL76",
+                    "STL77"
+                ]
+            }
+        ]
+    }
+]
