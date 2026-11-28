@@ -198,7 +198,140 @@
                 "de": "Sonnenaufgang am Meer"
             },
             "values": {
-                "en": "https://nurlingo.github.io/content/images/background/ocean-sunrise.jpg"
+                "en": "https://nurlingo.github.io/content/images/background/ocean-sunrise.jpg",
+                "thumbnail": "https://nurlingo.github.io/content/images/background/thumbs/ocean-sunrise.jpg",
+                "source": "https://freenaturestock.com/ocean-sunrise-gradient-sky/",
+                "license": "CC0 (https://freenaturestock.com/license/)"
+            }
+        },
+        {
+            "id": "incredible-milky-way",
+            "type": "image",
+            "titles": {
+                "en": "Incredible Milky Way"
+            },
+            "values": {
+                "en": "https://nurlingo.github.io/content/images/background/incredible-milky-way.jpg",
+                "thumbnail": "https://nurlingo.github.io/content/images/background/thumbs/incredible-milky-way.jpg",
+                "source": "https://freenaturestock.com/incredible-milky-way-2/",
+                "license": "CC0 (https://freenaturestock.com/license/)"
+            }
+        },
+        {
+            "id": "stunning-milky-way",
+            "type": "image",
+            "titles": {
+                "en": "Stunning Milky Way"
+            },
+            "values": {
+                "en": "https://nurlingo.github.io/content/images/background/stunning-milky-way.jpg",
+                "thumbnail": "https://nurlingo.github.io/content/images/background/thumbs/stunning-milky-way.jpg",
+                "source": "https://freenaturestock.com/stunning-milky-way/",
+                "license": "CC0 (https://freenaturestock.com/license/)"
+            }
+        },
+        {
+            "id": "clouds-covering-the-landscape",
+            "type": "image",
+            "titles": {
+                "en": "Clouds Covering the Landscape"
+            },
+            "values": {
+                "en": "https://nurlingo.github.io/content/images/background/clouds-covering-the-landscape.jpg",
+                "thumbnail": "https://nurlingo.github.io/content/images/background/thumbs/clouds-covering-the-landscape.jpg",
+                "source": "https://freenaturestock.com/clouds-covering-the-landscape/",
+                "license": "CC0 (https://freenaturestock.com/license/)"
+            }
+        },
+        {
+            "id": "tall-waterfall",
+            "type": "image",
+            "titles": {
+                "en": "Tall Waterfall"
+            },
+            "values": {
+                "en": "https://nurlingo.github.io/content/images/background/tall-waterfall.jpg",
+                "thumbnail": "https://nurlingo.github.io/content/images/background/thumbs/tall-waterfall.jpg",
+                "source": "https://freenaturestock.com/tall-waterfall/",
+                "license": "CC0 (https://freenaturestock.com/license/)"
+            }
+        },
+        {
+            "id": "thin-misty-waterfall",
+            "type": "image",
+            "titles": {
+                "en": "Thin Misty Waterfall"
+            },
+            "values": {
+                "en": "https://nurlingo.github.io/content/images/background/thin-misty-waterfall.jpg",
+                "thumbnail": "https://nurlingo.github.io/content/images/background/thumbs/thin-misty-waterfall.jpg",
+                "source": "https://freenaturestock.com/thin-misty-waterfall/",
+                "license": "CC0 (https://freenaturestock.com/license/)"
+            }
+        },
+        {
+            "id": "misty-rock-cliff",
+            "type": "image",
+            "titles": {
+                "en": "Misty Rock Cliff"
+            },
+            "values": {
+                "en": "https://nurlingo.github.io/content/images/background/misty-rock-cliff.jpg",
+                "thumbnail": "https://nurlingo.github.io/content/images/background/thumbs/misty-rock-cliff.jpg",
+                "source": "https://freenaturestock.com/misty-rock-cliff/",
+                "license": "CC0 (https://freenaturestock.com/license/)"
+            }
+        },
+        {
+            "id": "beautiful-autumn-lake",
+            "type": "image",
+            "titles": {
+                "en": "Beautiful Autumn Lake"
+            },
+            "values": {
+                "en": "https://nurlingo.github.io/content/images/background/beautiful-autumn-lake.jpg",
+                "thumbnail": "https://nurlingo.github.io/content/images/background/thumbs/beautiful-autumn-lake.jpg",
+                "source": "https://freenaturestock.com/beautiful-autumn-lake/",
+                "license": "CC0 (https://freenaturestock.com/license/)"
+            }
+        },
+        {
+            "id": "snowy-frigid-mountain",
+            "type": "image",
+            "titles": {
+                "en": "Snowy Frigid Mountain"
+            },
+            "values": {
+                "en": "https://nurlingo.github.io/content/images/background/snowy-frigid-mountain.jpg",
+                "thumbnail": "https://nurlingo.github.io/content/images/background/thumbs/snowy-frigid-mountain.jpg",
+                "source": "https://freenaturestock.com/snowy-frigid-mountain/",
+                "license": "CC0 (https://freenaturestock.com/license/)"
+            }
+        },
+        {
+            "id": "rays-of-sunlight-in-a-forest",
+            "type": "image",
+            "titles": {
+                "en": "Rays of Sunlight in a Forest"
+            },
+            "values": {
+                "en": "https://nurlingo.github.io/content/images/background/rays-of-sunlight-in-a-forest.jpg",
+                "thumbnail": "https://nurlingo.github.io/content/images/background/thumbs/rays-of-sunlight-in-a-forest.jpg",
+                "source": "https://freenaturestock.com/rays-of-sunlight-in-a-forest/",
+                "license": "CC0 (https://freenaturestock.com/license/)"
+            }
+        },
+        {
+            "id": "green-aurora-borealis",
+            "type": "image",
+            "titles": {
+                "en": "Green Aurora Borealis"
+            },
+            "values": {
+                "en": "https://nurlingo.github.io/content/images/background/green-aurora-borealis.jpg",
+                "thumbnail": "https://nurlingo.github.io/content/images/background/thumbs/green-aurora-borealis.jpg",
+                "source": "https://freenaturestock.com/green-aurora-borealis/",
+                "license": "CC0 (https://freenaturestock.com/license/)"
             }
         }
     ]
