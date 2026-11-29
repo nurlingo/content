@@ -34,13 +34,7 @@
                             "tr": "Alfabe şarkısı",
                             "id": "Lagu Alfabet",
                             "uz": "Alifbo qo‘shig‘i"
-                        },
-                        "elements": [
-                            "ا",
-                            "ب",
-                            "ت",
-                            "ث"
-                        ]
+                        }
                     },
                     {
                         "id": "0",
@@ -2080,12 +2074,7 @@
                         },
                         "dependent_items": {
                             "7": "finish"
-                        },
-                        "elements": [
-                            "بَ",
-                            "بُ",
-                            "بِ"
-                        ]
+                        }
                     }
                 ]
             },
