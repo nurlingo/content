@@ -2072,6 +2072,31 @@
                 },
                 "items": [
                     {
+                        "id": "readar",
+                        "type": "link",
+                        "titles": {
+                            "en": "Karam: learn to read Arabic",
+                            "ru": "Karam: учись читать по-арабски",
+                            "fr": "Karam : apprendre à lire l'arabe",
+                            "tr": "Karam: Arapça okumayı öğren",
+                            "id": "Karam: belajar membaca bahasa Arab"
+                        },
+                        "descriptions": {
+                            "en": "Step 2: Join the letters into words",
+                            "ru": "Шаг 2й: Соединяйте буквы в слова",
+                            "fr": "Étape 2 : assemblez les lettres en mots",
+                            "tr": "2. Adım: Harfleri birleştirip kelimeler oluşturun",
+                            "id": "Langkah 2: Gabungkan huruf menjadi kata"
+                        },
+                        "urls": {
+                            "en": "https://apps.apple.com/app/id1364988718?platform=iphone",
+                            "ru": "https://apps.apple.com/app/id1364988718?platform=iphone",
+                            "fr": "https://apps.apple.com/app/id1364988718?platform=iphone",
+                            "tr": "https://apps.apple.com/app/id1364988718?platform=iphone",
+                            "id": "https://apps.apple.com/app/id1364988718?platform=iphone"
+                        }
+                    },
+                    {
                         "id": "namaz",
                         "type": "link",
                         "titles": {
@@ -2087,75 +2112,6 @@
                             "fr": "https://onelink.to/namaz",
                             "tr": "https://onelink.to/namaz",
                             "id": "https://onelink.to/namaz"
-                        }
-                    },
-                    {
-                        "id": "joode",
-                        "type": "link",
-                        "titles": {
-                            "en": "Joode: Arabic Alphabet in two hours",
-                            "ru": "Joode: Арабский алфавит за два часа",
-                            "fr": "Joode : L'alphabet arabe en deux heures",
-                            "tr": "Joode: İki Saatte Arap Alfabesi",
-                            "id": "Joode: Alfabet Arab dalam Dua Jam"
-                        },
-                        "urls": {
-                            "en": "https://onelink.to/joode",
-                            "ru": "https://onelink.to/joode",
-                            "fr": "https://onelink.to/joode",
-                            "tr": "https://onelink.to/joode",
-                            "id": "https://onelink.to/joode"
-                        },
-                        "shows": {
-                            "en": 0,
-                            "ru": 0,
-                            "fr": 0,
-                            "tr": 0,
-                            "id": 0
-                        }
-                    },
-                    {
-                        "id": "readar",
-                        "type": "link",
-                        "titles": {
-                            "en": "Read Arabic: Learn to join letters into words",
-                            "ru": "Read Arabic: Учимся соединять буквы в слова",
-                            "fr": "Read Arabic : Apprendre à assembler des lettres en mots",
-                            "tr": "Read Arabic: Harfleri Kelimelere Dönüştürme",
-                            "id": "Read Arabic: Belajar Menggabungkan Huruf Menjadi Kata"
-                        },
-                        "urls": {
-                            "en": "https://onelink.to/readarabic",
-                            "ru": "https://onelink.to/readar",
-                            "fr": "https://onelink.to/readarabic",
-                            "tr": "https://onelink.to/readarabic",
-                            "id": "https://onelink.to/readarabic"
-                        },
-                        "descriptions": {
-                            "en": "Next step after Joode",
-                            "ru": "Второй шаг после Joode",
-                            "fr": "Étape suivante après Joode",
-                            "tr": "Joode'den Sonraki Adım",
-                            "id": "Langkah Berikutnya setelah Joode"
-                        }
-                    },
-                    {
-                        "id": "thani",
-                        "type": "link",
-                        "titles": {
-                            "en": "Thani: Learn to read letters with vowels",
-                            "ru": "Thani: Учимся читать буквы с гласными",
-                            "fr": "Thani : Apprendre à lire les lettres avec des voyelles",
-                            "tr": "Thani: Sesli Harfleri Okumayı Öğren",
-                            "id": "Thani: Belajar Membaca Huruf dengan Vokal"
-                        },
-                        "descriptions": {},
-                        "urls": {
-                            "en": "https://apps.apple.com/ru/app/thani-learn-to-read-arabic/id6476807629",
-                            "ru": "https://apps.apple.com/ru/app/thani-learn-to-read-arabic/id6476807629",
-                            "fr": "https://apps.apple.com/ru/app/thani-learn-to-read-arabic/id6476807629",
-                            "tr": "https://apps.apple.com/ru/app/thani-learn-to-read-arabic/id6476807629",
-                            "id": "https://apps.apple.com/ru/app/thani-learn-to-read-arabic/id6476807629"
                         }
                     },
                     {
