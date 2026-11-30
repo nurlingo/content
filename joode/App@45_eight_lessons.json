@@ -616,6 +616,7 @@
                     {
                         "id": "support_app",
                         "type": "action",
+                        "max_bundle_version": 53,
                         "titles": {
                             "en": "Donate to the project",
                             "ru": "Поддержать разработчика",

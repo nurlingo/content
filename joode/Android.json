@@ -2487,12 +2487,12 @@
                         "id": "rate_app",
                         "type": "action",
                         "titles": {
-                            "en": "Rate us in the AppStore",
-                            "ru": "Оставить отзыв в AppStore",
-                            "fr": "Laisser un avis dans l'AppStore",
-                            "tr": "AppStore'da bir inceleme bırakın",
-                            "id": "Tinggalkan ulasan di AppStore",
-                            "uz": "AppStore’da baholang"
+                            "en": "Rate us on Google Play",
+                            "ru": "Оставить отзыв в Google Play",
+                            "fr": "Laisser un avis sur Google Play",
+                            "tr": "Google Play'de bir inceleme bırakın",
+                            "id": "Tinggalkan ulasan di Google Play",
+                            "uz": "Google Play’da baholang"
                         },
                         "descriptions": {
                             "en": "Your ratings and reviews will help us reach more people",
@@ -2529,14 +2529,22 @@
                     },
                     {
                         "id": "support_app",
-                        "type": "action",
+                        "type": "link",
                         "titles": {
-                            "en": "Donate to the project",
+                            "en": "Support the developer",
                             "ru": "Поддержать разработчика",
-                            "fr": "Faire un don au projet",
-                            "tr": "Projeye bağış yapın",
-                            "id": "Donasi untuk proyek",
-                            "uz": "Loyihaga xayriya qiling"
+                            "fr": "Soutenir le développeur",
+                            "tr": "Geliştiriciyi destekleyin",
+                            "id": "Dukung pengembang",
+                            "uz": "Dasturchini qo‘llab-quvvatlash"
+                        },
+                        "urls": {
+                            "en": "https://www.namaz.live/donate",
+                            "ru": "https://web.namaz.live/donate-ru/",
+                            "fr": "https://www.namaz.live/donate",
+                            "tr": "https://www.namaz.live/donate",
+                            "id": "https://www.namaz.live/donate",
+                            "uz": "https://www.namaz.live/donate"
                         }
                     },
                     {
