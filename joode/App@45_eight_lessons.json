@@ -23,6 +23,17 @@
                 },
                 "items": [
                     {
+                        "id": "alphabet",
+                        "type": "song",
+                        "titles": {
+                            "en": "Alphabet Song",
+                            "ru": "Песня-алфавит",
+                            "fr": "La chanson de l'alphabet",
+                            "tr": "Alfabe şarkısı",
+                            "id": "Lagu Alfabet"
+                        }
+                    },
+                    {
                         "id": "0",
                         "type": "lesson",
                         "titles": {
@@ -173,6 +184,20 @@
                         ],
                         "dependent_items": {
                             "6": "finish"
+                        }
+                    },
+                    {
+                        "id": "vowels",
+                        "type": "song",
+                        "titles": {
+                            "en": "Vowels Song",
+                            "ru": "Песня гласных",
+                            "fr": "La chanson des voyelles",
+                            "tr": "Ünlüler",
+                            "id": "Huruf Vokal"
+                        },
+                        "dependent_items": {
+                            "7": "finish"
                         }
                     }
                 ]
@@ -465,31 +490,6 @@
                     "id": "Edukasi"
                 },
                 "items": [
-                    {
-                        "id": "alphabet",
-                        "type": "song",
-                        "titles": {
-                            "en": "Alphabet Song",
-                            "ru": "Песня-алфавит",
-                            "fr": "La chanson de l'alphabet",
-                            "tr": "Alfabe şarkısı",
-                            "id": "Lagu Alfabet"
-                        }
-                    },
-                    {
-                        "id": "vowels",
-                        "type": "song",
-                        "titles": {
-                            "en": "Vowels Song",
-                            "ru": "Песня гласных",
-                            "fr": "La chanson des voyelles",
-                            "tr": "Ünlüler",
-                            "id": "Huruf Vokal"
-                        },
-                        "dependent_items": {
-                            "7": "finish"
-                        }
-                    },
                     {
                         "id": "dua",
                         "type": "song",
